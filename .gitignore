@@ -23,6 +23,10 @@ log.txt
 /platforms
 /plugins
 
+# Android signing
+/android/key.properties
+/android/keystore/
+
 # Compiled output
 /dist
 /tmp
